@@ -1,16 +1,39 @@
-# React + Vite
+# 🧠 React Quiz Application
+## Live View:- https://reactquizmcq.netlify.app/ <br>
+An interactive **Quiz Application** built using **React**, **Tailwind CSS**, and **DaisyUI**.  
+Users can customize quiz settings and attempt multiple-choice questions fetched dynamically from the **Open Trivia Database (OpenTDB) API**.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project focuses on practicing **core React concepts** such as state management, component communication, conditional rendering, and API integration.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- 🎯 Quiz settings:
+  - Select category
+  - Select difficulty level
+  - Choose number of questions
+- 🌐 Fetches live quiz data from OpenTDB API
+- 🎲 Randomized options for each question
+- ⏳ Loading spinner while data is fetched
+- ✅ Real-time score calculation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** (Functional Components & Hooks)
+  - useState
+  - useEffect
+- **Axios** – API requests
+- **Tailwind CSS** – Styling
+- **DaisyUI** – UI components
+- **OpenTDB API** – Quiz data source
+
+---
+
+Note:- As my aim was to revise react concepts so i mainly focused on logic, so the UI is simple. <br>
+Code by @nkit.
+
+
+
